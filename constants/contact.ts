@@ -13,4 +13,4 @@ export const CONTACT_LINKS = [
   },
 ];
 
-export const CONTACT_EMAIL = "niklas.blum97@gmail.com";
+export const CONTACT_EMAIL = "info@niklas-blum.de";

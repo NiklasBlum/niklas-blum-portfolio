@@ -78,7 +78,7 @@ export default function RootLayout({
                 url: absoluteUrl("/"),
                 image: absoluteUrl("/Headshot.webp"),
                 jobTitle: "Freelance Webentwickler",
-                email: "mailto:niklas.blum97@gmail.com",
+                email: "mailto:info@niklas-blum.de",
                 knowsAbout: [
                   "React",
                   "Next.js",
