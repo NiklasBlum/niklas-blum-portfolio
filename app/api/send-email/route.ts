@@ -21,7 +21,7 @@ export async function POST(request: NextRequest) {
         Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "Portfolio Contact <onboarding@resend.dev>",
+        from: "Portfolio Contact <info@niklas-blum.de>",
         to: CONTACT_EMAIL,
         reply_to: email,
         subject: `Neue Nachricht über Niklas Blum Portfolio von ${name}`,
@@ -36,6 +36,7 @@ export async function POST(request: NextRequest) {
 
     if (!response.ok) {
       const error = await response.json();
+      console.log(error);
       return NextResponse.json(
         { error: "Failed to send email", details: error },
         { status: 500 },
